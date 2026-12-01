@@ -2,6 +2,8 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+Movie results can be sorted by newest, oldest, A-Z, or Z-A.
+
 ## Available Scripts
 
 In the project directory, you can run:

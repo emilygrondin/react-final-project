@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>react-movie-api-fes4students</title>
+    <script type="module" crossorigin="" src="/assets/index-pXLtEZKR.js"></script>
+    <link rel="stylesheet" crossorigin="" href="/assets/index-CIIsHZBP.css">
+  <script src="chrome-extension://liecbddmkiiihnedobmlmillhodjkdmb/js/recordConsoleEvents.js"></script>
+</head>
+<body>
+    <div id="root">
+        <nav class="nav">
+            <div class="logo">
+                <img alt="" class="logo__img" src="/assets/fes-logo-CA3sE636.png">
+                <div class="logo__title"><span>Simplified</span> Flix</div>
+            </div>
+            <form action="javascript:throw new Error('A React form was unexpectedly submitted. If you called form.submit() manually, consider using form.requestSubmit() instead. If you\'re trying to use event.stopPropagation() in a submit event handler, consider also calling event.preventDefault().')" class="search-form" id="searchForm" name="searchForm">
+                <div class="search-form__group">
+                    <label for="searchInput"></label>
+                    <input class="search-form__input" 
+                    id="searchInput" 
+                    placeholder="Search movies..." 
+                    required="" 
+                    type="text" 
+                    value="" 
+                    name="searchInput">
+                    <script>
+                        document.getElementById('searchInput')
+                            .addEventListener('input', (e) => {
+                            const searchText = e.target.value; // current search query
+                            console.log('You are searching for:', searchText);
+                            });
+                    </script>
+                    <button class="search-form__button" type="submit" aria-label="Search">
+                        <svg class="search-form__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="7"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                    </button>
+                </div>
+            </form>
+        </nav>
+        <div class="main">
+            <div class="controls">
+                <p id="resultsInfo" class="resultsInfo">Showing: Avengers</p>
+                <div class="sort__container">
+                    <label for="sortSelect">Sort:</label>
+                    <select id="sortSelect">
+                        <option value="default">Default</option>
+                        <option value="a-z">A - Z</option>
+                        <option value="z-a">Z - A</option>
+                        <option value="newest">Newest</option>
+                        <option value="oldest">Oldest</option>
+                    </select>
+                </div>
+            </div>
+            <div className="movies-grid" id="moviesGrid">
+                <div className="movie-card">
+                    <a href="/tt0848228" data-discover="true">
+                        <img alt="The Avengers" class="movie-card__img" 
+                        src="https://m.media-amazon.com/images/M/MV5BNGE0YTVjNzUtNzJjOS00NGNlLTgxMzctZTY4YTE1Y2Y1ZTU4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg">
+                        <h2 class="movie-card__title">The Avengers</h2>
+                        <p class="movie-card__year">2012</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <footer>
+            <p>Created by Simplified. Powered by OMDBapi.</p>
+        </footer>
+    </div>
+</body>
+</html>
+

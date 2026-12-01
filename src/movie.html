@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="root">
+        <nav class="nav">
+            <div class="logo">
+                <img alt="" class="logo__img" src="/assets/fes-logo-CA3sE636.png">
+                <div class="logo__title"><span>Simplified</span> Flix</div>
+            </div>
+                <form action="javascript:throw new Error('A React form was unexpectedly submitted. If you called form.submit() manually, consider using form.requestSubmit() instead. If you\'re trying to use event.stopPropagation() in a submit event handler, consider also calling event.preventDefault().')" class="search-form" id="searchForm" name="searchForm">
+                    <div class="search-form__group">
+                        <label for="searchInput"></label>
+                        <input class="search-form__input" id="searchInput" placeholder="Search movies..." required="" type="text" value="avengers" name="searchInput">
+                        <button class="search-form__button" type="submit" aria-label="Search">
+                            <svg class="search-form__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="11" cy="11" r="7"></circle>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                            </svg>
+                        </button>
+                    </div>
+                </form>
+            </nav>
+            <div class="main">
+                <div class="movie-details__container">
+                    <div class="movie-details__back">
+                        <a class="movie-details__back-link" href="/" data-discover="true">← Back</a>
+                    </div>
+                    <div class="movie-details__content">
+                        <div class="movie-details__poster--wrapper">
+                            <img alt="The Avengers" class="movie-details__poster" src="https://m.media-amazon.com/images/M/MV5BNGE0YTVjNzUtNzJjOS00NGNlLTgxMzctZTY4YTE1Y2Y1ZTU4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg">
+                            <div class="movie-details__info">
+                                <h1 class="movie-details__title">The Avengers</h1>
+                                <p class="movie-details__year"><strong>Year:</strong> 2012</p>
+                                <p class="movie-details__rating"><strong>Rating:</strong> 8.0/10</p>
+                                <p class="movie-details__released"><strong>Released:</strong> 04 May 2012</p>
+                            </div>
+                        </div>
+                        <div class="movie-details__text--wrapper">
+                            <div class="movie-details__detail">
+                                <h3>Genre</h3>
+                                <p>Action, Sci-Fi</p>
+                            </div>
+                            <div class="movie-details__detail">
+                                <h3>Writer</h3>
+                                <p>Joss Whedon, Zak Penn</p>
+                            </div>
+                            <div class="movie-details__detail">
+                                <h3>Actors</h3>
+                                <p>Robert Downey Jr., Chris Evans, Scarlett Johansson</p>
+                            </div>
+                            <div class="movie-details__detail">
+                                <h3>Plot</h3>
+                                <p>Earth's mightiest heroes must come together and learn to fight as a team if they are going to stop the mischievous Loki and his alien army from enslaving humanity.</p>
+                            </div>
+                            <div class="movie-details__detail">
+                                <h3>Language</h3>
+                                <p>English, Russian</p>
+                            </div>
+                            <div class="movie-details__detail">
+                                <h3>Awards</h3>
+                                <p>Nominated for 1 Oscar. 43 wins &amp; 81 nominations total</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <footer>
+                <p>Created by Simplified. Powered by OMDBapi.</p>
+            </footer>
+        </div>
+</body>
+</html>
